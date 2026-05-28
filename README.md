@@ -70,22 +70,6 @@ Codex 使用固定的 8x9 宠物图集。本包的动作映射如下：
 - Background: transparent
 - Manifest: `pet.json`
 
-## 上传社区时的说明建议
-
-可以直接上传整个仓库，或者上传 release zip。建议保留这些文件：
-
-```text
-README.md
-NOTICE.md
-install.ps1
-install.sh
-shaniu/pet.json
-shaniu/spritesheet.webp
-preview/contact-sheet.png
-```
-
-不建议上传生成过程中的 `hatch-shaniu-run` 全量目录，因为里面包含中间工程文件，不是安装必需品。
-
 ## 注意事项
 
 - 这是 fan-made 自定义宠物，不是官方资源。
